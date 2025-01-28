@@ -1,0 +1,21 @@
+[submodule "Apel_GC"]
+	path = Apel_GC
+	url = git@github.com:Chorale-Corpus/Apel_GC.git
+[submodule "Bach_JS"]
+	path = Bach_JS
+	url = git@github.com:Chorale-Corpus/Bach_JS.git
+[submodule "Goudimel_C"]
+	path = Goudimel_C
+	url = git@github.com:Chorale-Corpus/Goudimel_C.git
+[submodule "Kittel_JC"]
+	path = Kittel_JC
+	url = git@github.com:Chorale-Corpus/Kittel_JC.git
+[submodule "Rein_JB"]
+	path = Rein_JB
+	url = git@github.com:Chorale-Corpus/Rein_JB.git
+[submodule "Schiorring"]
+	path = Schiorring
+	url = git@github.com:Chorale-Corpus/Schiorring.git
+[submodule "Zinck_BF"]
+	path = Zinck_BF
+	url = git@github.com:Chorale-Corpus/Zinck_BF.git
