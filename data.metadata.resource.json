@@ -241,6 +241,22 @@
         "type": "string"
       },
       {
+        "name": "ISRC",
+        "type": "string"
+      },
+      {
+        "name": "mb:recording",
+        "type": "string"
+      },
+      {
+        "name": "musicbrainz",
+        "type": "string"
+      },
+      {
+        "name": "spotify",
+        "type": "string"
+      },
+      {
         "name": "staff_3_instrument",
         "type": "string"
       },
@@ -310,8 +326,8 @@
       "piece"
     ],
     "facet": "metadata",
-    "identifier": "Q6n0ShH89moRYw",
-    "filepath": "metadata/Q6n0ShH89moRYw.schema.yaml",
+    "identifier": "dPRY0tQu4J41tg",
+    "filepath": "metadata/dPRY0tQu4J41tg.schema.yaml",
     "used_in": "data"
   },
   "creator": {
@@ -324,8 +340,8 @@
       "name": "Johannes Hentschel",
       "@id": "https://orcid.org/0000-0002-1986-9545"
     },
-    "softwareVersion": "2.5.3"
+    "softwareVersion": "2.5.3.post1.dev8+ge81381b"
   },
-  "git_revision": "1df3aeea6fcf69a45461af8ab8632c0bcfb00813",
-  "git_tag": "1df3aee"
+  "git_revision": "2f7ac58475791245736cfa676675a98bc1eeac39",
+  "git_tag": "2f7ac58"
 }
