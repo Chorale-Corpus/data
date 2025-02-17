@@ -3,7 +3,7 @@
 """Script to convert the MSCX files of all sub-corpora to MEI and MusicXML.
 In its current state, the script requires that the repositories of the sub-corpora are clean and that they do not
 already have a branch of the same name as the working branch (default: "conversion").
-When the file is executed, it assumes to be located at the top level of a full recursive clone of
+When the file is executed, it assumes to be located in a folder at the top level of a full recursive clone of
 https://github.com/Chorale-Corpus/data
 
 Requirements: A working installation of MuseScore 4 (for MEI support), and:
@@ -156,5 +156,10 @@ def run(path: str):
 
 if __name__ == "__main__":
     this_file = os.path.abspath(__file__)
-    path = os.path.dirname(this_file)
+    path = os.path.abspath(
+        os.path.join(
+            os.path.dirname(this_file),
+            ".."
+        )
+    )
     run(path)
