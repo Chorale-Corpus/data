@@ -1,22 +1,5 @@
 {
     "license": "CC-BY-NC-SA-4.0",
-    "contributors": [
-        {
-            "name": "Belle, Anna",
-            "type": "Annotator",
-            "orcid": "0000-0000-0000-0000"
-        },
-        {
-            "name": "Daraud, Christine",
-            "type": "DataCurator",
-            "orcid": "0000-0000-0000-0000"
-        },
-        {
-            "name": "Fuhrmann, Erna",
-            "type": "DataCollector",
-            "orcid": "0000-0000-0000-0000"
-        }
-    ],
     "title": "Beyond Ba(t)ch: A Multimodal Meta-Corpus of Digital Chorale Transcriptions and Related Data",
     "keywords": [
         "music research",
@@ -36,7 +19,7 @@
     "creators": [
         {
             "name": "Gerhardt, Kirsten",
-            "affiliation": "Christian-Albrechts-Universität zu Kiel",
+            "affiliation": "Christian-Albrechts-Universität zu Kiel"
         },
         {
             "orcid": "0000-0002-1986-9545",
@@ -44,15 +27,15 @@
             "name": "Hentschel, Johannes"
         },
         {
-            "name": "Phan, Victor D.",
+            "name": "Phan, Victor D."
         },
         {
             "name": "Kirsch, Matthias",
-            "affiliation": "Christian-Albrechts-Universität zu Kiel",
+            "affiliation": "Christian-Albrechts-Universität zu Kiel"
         },
         {
             "name": "Kirsch, Kathrin",
-            "affiliation": "Christian-Albrechts-Universität zu Kiel",
+            "affiliation": "Christian-Albrechts-Universität zu Kiel"
         },
         {
             "orcid": "0000-0003-0722-3074",
