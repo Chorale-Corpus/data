@@ -1,10 +1,97 @@
-# Chorale Corpus
+![Version](https://img.shields.io/github/v/release/Chorale-Corpus/data?display_name=tag)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17229783.svg)](https://doi.org/10.5281/zenodo.17229783)
+![GitHub repo size](https://img.shields.io/github/repo-size/Chorale-Corpus/data)
+![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-9cf)
 
-You can clone all repositories using
 
-    git clone --recursive -j8 git@github.com:Chorale-Corpus/data.git
+This is the README file for the meta-corpus of the [Chorale Corpus initiative](https://github.com/Chorale-Corpus), a multi-institutional effort to bring together a wide collection of digital chorale transcriptions for musicians and researchers.
 
-where `-j8` means running 8 jobs in parallel.
+When you use (parts of) this dataset in your work, please read and cite the accompanying data report:
+
+_Gerhardt, K., Hentschel, J., Phan, V. D., Kirsch, M., Kirsch, K., & Gotham, M. R. H. (2026). Beyond Ba(t)ch: A Multimodal Meta-Corpus of Digital Chorale Transcriptions and Related Data. Transactions of the International Society for Music Information Retrieval, 9(1), 440–455. https://doi.org/10.5334/tismir.226_
+
+# Beyond Ba(t)ch: A Multimodal Meta-Corpus of Digital Chorale Transcriptions and Related Data
+
+Chorales (broadly speaking, hymns) have featured prominently in the musical life of Western cultures for hundreds of years — and, more recently, as a focus of attention in computational approaches to music, where the dominance of 'the Bach Chorales' is a strange quirk of history. This meta-corpus brings together a wider collection of chorales, still centred on Germany and the 18th century, but featuring more collections from that regional-temporal centre and expanding beyond it.
+
+The meta-corpus combines the following sub-corpora, included as git submodules (DOI links always point at the latest version of the respective sub-corpus):
+
+* Georg Christian Apel (1775–1841) – Vollständiges Choralbuch [[DOI](https://doi.org/10.5281/zenodo.21798363)][[repo](https://github.com/Chorale-Corpus/Apel_GC)][[ZIP](https://github.com/Chorale-Corpus/Apel_GC/archive/refs/heads/main.zip)]
+* J.S. Bach – 389 Chorale Settings (Choralgesänge) [[DOI](https://doi.org/10.5281/zenodo.21798158)][[repo](https://github.com/Chorale-Corpus/Bach_JS)][[ZIP](https://github.com/Chorale-Corpus/Bach_JS/archive/refs/heads/main.zip)]
+* Claude Goudimel – The Geneva Psalter [[DOI](https://doi.org/10.5281/zenodo.17234553)][[repo](https://github.com/Chorale-Corpus/Goudimel_C)][[ZIP](https://github.com/Chorale-Corpus/Goudimel_C/archive/refs/heads/main.zip)]
+* Johann Christian Kittel – 'Vierstimmige Choräle' and '24 Choräle mit acht verschiedenen Bässen' [[DOI](https://doi.org/10.5281/zenodo.21797367)][[repo](https://github.com/Chorale-Corpus/Kittel_JC)][[ZIP](https://github.com/Chorale-Corpus/Kittel_JC/archive/refs/heads/main.zip)]
+* Johann Balthasar Rein (1714–1794) – Vierstimmig Choralbuch [[DOI](https://doi.org/10.5281/zenodo.21798095)][[repo](https://github.com/Chorale-Corpus/Rein_JB)][[ZIP](https://github.com/Chorale-Corpus/Rein_JB/archive/refs/heads/main.zip)]
+* Niels Schiørring (1743–1789) – Choralbook [[DOI](https://doi.org/10.5281/zenodo.21796999)][[repo](https://github.com/Chorale-Corpus/Schiorring)][[ZIP](https://github.com/Chorale-Corpus/Schiorring/archive/refs/heads/main.zip)]
+* Bendix Friedrich Zinck (1715–1799) – Vollständige Sammlung der Melodien [[DOI](https://doi.org/10.5281/zenodo.21798059)][[repo](https://github.com/Chorale-Corpus/Zinck_BF)][[ZIP](https://github.com/Chorale-Corpus/Zinck_BF/archive/refs/heads/main.zip)]
+
+## Getting the data
+
+* download individual sub-corpora as ZIP files using the URLs provided above
+* download a [Frictionless Datapackage](https://specs.frictionlessdata.io/data-package/) that includes concatenations of the TSV files of all sub-corpora and a JSON descriptor:
+  * [data.zip](https://github.com/Chorale-Corpus/data/releases/latest/download/data.zip)
+  * [data.datapackage.json](https://github.com/Chorale-Corpus/data/releases/latest/download/data.datapackage.json)
+* clone the repo with all submodules:
+
+      git clone --recursive -j8 git@github.com:Chorale-Corpus/data.git
+
+  where `-j8` means running 8 jobs in parallel.
+
+## Data Formats
+
+Every sub-corpus follows the same layout; see the individual sub-corpus READMEs for details and provenance. Information related to one and the same chorale is represented in multiple formats, with identical filename prefixes acting as IDs:
+
+* an uncompressed [MuseScore](https://musescore.org) 3.6.2 file (`.mscx`), the authoritative format;
+* an [MEI](https://music-encoding.org/) file (`MEI/`) and a musicXML file (`musicXML/`), both automatically converted from the MuseScore file using MuseScore 4 — convenient, but without guarantee of perfect congruence with the source files;
+* three TSV tables extracted with [ms3](https://ms3.readthedocs.io/): `notes/`, `measures/`, and `chords/` (the latter containing markup such as lyrics and bass figures), each accompanied by a JSON descriptor following the [Frictionless specification](https://specs.frictionlessdata.io/tabular-data-resource/).
+
+In addition, each sub-corpus comes with a `metadata.tsv` (one row per chorale), and this meta-repo provides the concatenation of all of them as [`data.metadata.tsv`](./data.metadata.tsv), described by [`data.metadata.resource.json`](./data.metadata.resource.json). The scripts used for maintaining the meta-corpus (score conversion, metadata concatenation) are in the [`code/`](./code) folder.
+
+### Opening Scores
+
+You can open the scores in the sub-corpora with the free and open source score editor [MuseScore](https://musescore.org). Please note that the authoritative `.mscx` files are edited with [MuseScore 3.6.2](https://github.com/musescore/MuseScore/releases/tag/v3.6.2) exclusively, whereas the MEI and musicXML versions are generated from them using MuseScore 4.
+
+### Opening TSV files in a spreadsheet
+
+Tab-separated value (TSV) files are like Comma-separated value (CSV) files and can be opened with most modern text editors. However, for correctly displaying the columns, you might want to use a spreadsheet or an addon for your favourite text editor. When you use a spreadsheet such as Excel, it might annoy you by interpreting fractions as dates. This can be circumvented by using `Data --> From Text/CSV` or the free alternative [LibreOffice Calc](https://www.libreoffice.org/download/download/). Other than that, TSV data can be loaded with every modern programming language.
+
+### Loading TSV files in Python
+
+Since the TSV files contain null values, lists, fractions, and numbers that are to be treated as strings, you may want to use this code to load any TSV files related to this repository (provided you're doing it in Python). After a quick `pip install -U ms3` (requires Python 3.10 or later) you'll be able to load any TSV like this:
+
+```python
+import ms3
+
+metadata = ms3.load_tsv("data.metadata.tsv")               # metadata for all chorales
+notes = ms3.load_tsv("Apel_GC/notes/A-MCAU_AP1832-001_SID026.notes.tsv")
+```
+
+You can look up what any column means in the documentation of ms3: https://ms3.readthedocs.io/columns
+
+## Version history
+
+See the [GitHub releases](https://github.com/Chorale-Corpus/data/releases).
+
+## Questions, Suggestions, Corrections, Bug Reports
+
+Please [create an issue](https://github.com/Chorale-Corpus/data/issues) and/or feel free to fork and submit pull requests.
+
+## Cite as
+
+> Gerhardt, K., Hentschel, J., Phan, V. D., Kirsch, M., Kirsch, K., & Gotham, M. R. H. (2026). Beyond Ba(t)ch: A Multimodal Meta-Corpus of Digital Chorale Transcriptions and Related Data. Transactions of the International Society for Music Information Retrieval, 9(1), 440–455. https://doi.org/10.5334/tismir.226
+
+## License
+
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)).
+
+![cc-by-nc-sa-image](https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png)
+
+## Generating data.zip
+
+This file is required for generating a new Zenodo release. Contrary to the corpus directories, this needs to happen manually for meta-repositories which compile submodules because they appear as empty folders in the automatically generated ZIP file. So to create the file manually, head to the top level of your local clone, make sure it is clean and fully up to date (`git submodule update --init --recursive`), and do:
+
+    zip -r data-v2.2.zip ./ -x '*.git*' '*.idea*'
+
+replacing `v2.2` with the relevant version number. The `'*.idea*'` exemplifies how more exclusions can be added to the command (here, it's ignoring all directories called `.idea` and their contents).
 
 # Overview
 
