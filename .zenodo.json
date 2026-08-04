@@ -22,12 +22,12 @@
             "affiliation": "Christian-Albrechts-Universität zu Kiel"
         },
         {
+            "name": "Hentschel, Johannes",
             "orcid": "0000-0002-1986-9545",
-            "affiliation": "Anton Bruckner University Linz",
-            "name": "Hentschel, Johannes"
+            "affiliation": "Anton Bruckner University Linz"
         },
         {
-            "name": "Phan, Victor D."
+            "name": "Phan, Victor Duy"
         },
         {
             "name": "Kirsch, Matthias",
@@ -38,17 +38,65 @@
             "affiliation": "Christian-Albrechts-Universität zu Kiel"
         },
         {
+            "name": "Gotham, Mark R. H.",
             "orcid": "0000-0003-0722-3074",
-            "affiliation": "King's College London",
-            "name": "Gotham, Mark"
+            "affiliation": "King's College London"
         }
     ],
     "access_right": "open",
     "related_identifiers": [
         {
             "scheme": "url",
-            "identifier": "https://github.com/Chorale-Corpus/Goudimel_C/tree/v2.1",
+            "identifier": "https://github.com/Chorale-Corpus/data/tree/v2.1",
             "relation": "references"
+        },
+        {
+            "scheme": "doi",
+            "identifier": "10.5334/tismir.226",
+            "relation": "isSupplementTo",
+            "resource_type": "publication-article"
+        },
+        {
+            "scheme": "doi",
+            "identifier": "10.5281/zenodo.21798363",
+            "relation": "hasPart",
+            "resource_type": "dataset"
+        },
+        {
+            "scheme": "doi",
+            "identifier": "10.5281/zenodo.21798158",
+            "relation": "hasPart",
+            "resource_type": "dataset"
+        },
+        {
+            "scheme": "doi",
+            "identifier": "10.5281/zenodo.17234553",
+            "relation": "hasPart",
+            "resource_type": "dataset"
+        },
+        {
+            "scheme": "doi",
+            "identifier": "10.5281/zenodo.21797367",
+            "relation": "hasPart",
+            "resource_type": "dataset"
+        },
+        {
+            "scheme": "doi",
+            "identifier": "10.5281/zenodo.21798095",
+            "relation": "hasPart",
+            "resource_type": "dataset"
+        },
+        {
+            "scheme": "doi",
+            "identifier": "10.5281/zenodo.21796999",
+            "relation": "hasPart",
+            "resource_type": "dataset"
+        },
+        {
+            "scheme": "doi",
+            "identifier": "10.5281/zenodo.21798059",
+            "relation": "hasPart",
+            "resource_type": "dataset"
         }
     ]
 }
